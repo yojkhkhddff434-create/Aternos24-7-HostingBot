@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": taigaming.aternos.me",
-    "port": 22400,
+    "ip": taigaming-v0Gu.aternos.me",
+    "port": 42188,
     "version":1.24.1 "",
     "try-creative": false
   },
